@@ -1,0 +1,1 @@
+# wa-image-blast-comunicado-com-texto-personalizado
